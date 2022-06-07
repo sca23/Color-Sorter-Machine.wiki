@@ -23,6 +23,9 @@ All servo motors work directly with your +5V supply rails but we have to be care
 
 Here we have made a sensor which is a combination of OPT101 photodiode IC and piranha LED’s.
 The OPT101 is a monolithic photodiode with on-chip transimpedance amplifier. The integrated combination of photodiode and transimpedance amplifier on a single chip eliminates the problems commonly encountered in discrete designs, such as leakage current errors, noise pick-up, and gain peaking as a result of stray capacitance. Output voltage increases linearly with light intensity. The amplifier is designed for single or dual power-supply operation.
+
+
+
 ![image](https://user-images.githubusercontent.com/37892206/172302813-bdf04631-1b5a-452e-bde6-dd8d1e74963b.png)
                
  _ Figure 3: Circuit of OPT101    _        
