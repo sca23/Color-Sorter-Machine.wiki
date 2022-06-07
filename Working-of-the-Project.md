@@ -76,13 +76,12 @@ _**Working**_
 					_Figure 8: Data flow of sorting_
 
 
-2.3 Design and Construction
-                                                                                                                                                                                                                               
+**2.3 Design and Construction **                                                                                                                                                                                                                           
  
 ![image](https://user-images.githubusercontent.com/37892206/172303610-a52c2889-18d0-4f76-9114-a7fdde0afe5e.png)
-         
-            
+                    
 _Figure 9: Testing of lower servo  _                                     
+
 ![image](https://user-images.githubusercontent.com/37892206/172303631-7129c0ef-4d4c-409a-9e1f-0c1ac94a7d18.png)
 
 _Figure 10: Testing of upper servo_ 
