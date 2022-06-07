@@ -84,7 +84,4 @@ _Figure 9: Testing of lower servo  _
 
 _Figure 10: Testing of upper servo_ 
 
-_Figure 11: Assembling of guide, sensor and µC  _                             
-
-``_Figure 12: Final Design_``
 
